@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Verdi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verdi_green</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/verdi_light</item>
+        <item name="colorOnPrimaryContainer">@color/verdi_dark</item>
+        <item name="colorSecondary">@color/verdi_blue</item>
+
+        <item name="colorSecondaryContainer">@color/verdi_light</item>
+        <item name="colorOnSecondaryContainer">@color/verdi_dark</item>
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">@color/verdi_text</item>
+        <item name="colorSurfaceVariant">@color/verdi_light</item>
+        <item name="colorOnSurfaceVariant">@color/verdi_muted</item>
+        <item name="colorOutline">#C4D3C6</item>
+        <item name="android:colorBackground">@color/verdi_bg</item>
+        <item name="android:statusBarColor">@color/verdi_green</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

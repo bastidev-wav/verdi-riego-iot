@@ -1,0 +1,2 @@
+device_id,humedad_suelo,temperatura,humedad_aire,bomba,restante_s,modo,umbral,duracion,alarma,sensor_ok,temp_ok,modo_sensor,actualizado_en,actualizado_en_hora_chile
+verdi-esp32-01,100,23,49,0,0,manual,25,8,1,1,1,digital,1797306198,2026-12-15 00:43:18

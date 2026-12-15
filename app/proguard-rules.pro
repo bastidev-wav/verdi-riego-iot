@@ -1,0 +1,4 @@
+-keep class cl.bastidev.verdi.data.Esp* { *; }
+-keep class cl.bastidev.verdi.data.PumpRequest { *; }
+-keep class cl.bastidev.verdi.data.ModeRequest { *; }
+-keep class cl.bastidev.verdi.data.Ack { *; }

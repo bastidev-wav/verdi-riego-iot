@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verdi_green">#2E7D32</color>
+    <color name="verdi_dark">#1B5E20</color>
+    <color name="verdi_light">#E8F5E9</color>
+    <color name="verdi_blue">#1E88E5</color>
+    <color name="verdi_blue_light">#E3F2FD</color>
+    <color name="verdi_amber">#F9A825</color>
+    <color name="verdi_amber_dark">#8A5A00</color>
+    <color name="verdi_bg">#E9EFEA</color>
+    <color name="verdi_text">#1D2B1F</color>
+    <color name="verdi_muted">#6B776D</color>
+    <color name="esp_dark">#263238</color>
+    <color name="ic_launcher_background">#2E7D32</color>
+</resources>

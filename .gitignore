@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+# Claves del firmware: no subir tus datos reales de WiFi
+firmware/verdi_esp32/secrets.h
+app/google-services.json
+# Configuración del servidor (credenciales de la base de datos)
+server/config.php
